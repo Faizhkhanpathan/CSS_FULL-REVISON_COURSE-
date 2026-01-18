@@ -1,0 +1,100 @@
+/* *{
+    display:inline-block ;
+    align-content:center;
+    text-align: center;
+
+}
+body{
+border: 2px solid black;
+height: 200px;
+width: 1000px;
+}
+div{
+   border: 2px solid black;
+}
+
+#div1{
+height: 100px;
+width: 100px;
+background-color: red;
+}
+#div2{
+height: 100px;
+width: 100px;
+background-color: red;
+
+}
+#div3{
+height: 100px;
+width: 100px;
+background-color: red;
+
+}
+#div4{
+height: 100px;
+width: 100px;
+background-color: red;
+
+}
+#div5{
+height: 100px;
+width: 100px;
+background-color: red;
+
+} */
+
+/* #navbar{
+    
+} */
+
+/* 
+.parent{
+    border: 2px solid black;
+    width: 100px;
+    height: 100px;
+}
+
+@media (width : 600px){
+.parent{
+    background-color: rgb(207, 213, 13);
+ }
+} */
+/* 
+@media (min-width: 600px) {
+    .parent{
+      background-color: #5c2020;
+    }
+}
+
+@media (max-width: 600px) {
+    .parent{
+      background-color: #5c2020;
+    }
+} */
+
+
+/* ------------------------------------------------------------------------------------------------/ */
+
+/* @media (min-width : 200px)and(max-width:300px) {
+.parent{
+    background-color: rgb(199, 202, 11);
+}    
+} */
+
+
+
+/* --------------------------------------------------------------------------------------------------------------- */
+
+
+/* .parent{
+    border: 2px solid black;
+   width: 100px;
+   height: 100px;
+    background-color: yellow;
+}
+
+@media (max-width : 300px) {
+    .parent{
+        background-color: green;
+    }
+} */

@@ -85,6 +85,11 @@ fixed – Positioned relative to the browser window; stays in the same place whe
 ​
 
 sticky – Positioned based on the user’s scroll; behaves like relative until a threshold, then sticks like fixed.
+
+
+--------------------------------------------------
+
+first put position then apply property
 ​
 -------------------------------------------------
 
@@ -134,7 +139,376 @@ Level - 4
 
 
 Flex-box 
-Flexible Box Layout  
-
+Flexible Box Layout
 IT is one dimensional layout  Mthod for arranging items in rows or Columns
+  
+display:flex;
 
+
+-----------------------------------------------------
+flexbox-direction
+
+flex-Direction : row;(default)     //left to right
+
+flex-direction : row-reverse;      //right to left
+
+flex-direction : column;            //top to bottom
+
+flex-direction : column-reverse;      //  bottom to top
+
+------------------------------------------------------
+Flex Properties
+for Flex Container
+
+justify-content : alignment along the main axis
+
+flex-start / flex-end / centre / space-evenly /space-between
+
+flex-wrap : nowrap / wrap / wrap-reverse
+
+align-items : flex-start || alignment along the cross axis
+
+align-content :flex-start|| center|| flex-start || flex-end || or-more || alignment of space between & around the content
+ 
+
+
+ex:
+
+
+nav .container {
+  display: flex;              /* REQUIRED */
+  justify-content:space-evenly;
+  align-items: center;        /* optional (vertical alignment) */
+}
+
+.container {
+  border: 2px solid black;
+}
+
+nav a {
+  text-decoration: none;
+  padding: 10px;              /* better than padding-left */
+}
+
+ ------------------------------------------------------
+
+ Flex Properties (for Flex Item) – Short & Important
+
+align-self
+Aligns an individual flex item along the cross axis, overriding align-items.
+Example: align-self: center || flex-end;                                         //align self priority high
+
+
+
+flex-grow                         
+Controls how much an item grows compared to others when extra space is available.
+Example: flex-grow: 1;
+
+flex-shrink                    //According to there size shrink or not 
+Controls how much an item shrinks compared to others when space is limited.
+Example: flex-shrink: 0;
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Media Queries    //help to create a reponsive websites
+
+Help create a responsive website
+
+@media (width: 600px) {
+  div {
+    background-color: red;
+  }
+}
+
+@media (min-width: 600px) {
+  div {
+    background-color: red;
+  }
+}
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
+
+ Try it  :
+
+
+li{
+    list-style-type:none;
+}
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+Transitions
+
+Transitions enable you to define the transition between two states of an element.
+
+transition-property: property you want to transition (font-size, width, etc.)
+
+transition-duration: 2s / 4ms …
+
+transition-timing-function: ease-in / ease-out / linear / steps …
+
+transition-delay: 2s / 4ms …
+
+
+
+------------------------------------------------------------------------------
+Transition-property: all;
+
+div:hover{
+
+}
+
+
+div:active{
+
+}
+----------------------------------
+
+transition-duration:2s;
+
+-----------------------------------
+transition-timing-function: ease-in / ease-out / linear / steps …
+
+
+transition-timing-function:steps(5);
+
+transition-timing-function:ease-in;   //ease in means slowly slowly 
+
+
+-----------------------------------
+
+transition-delay: 2s / 4ms …   //sec //mili sec
+
+
+
+
+-----------------------------------
+
+Transition shorthand 
+
+Property name | duration | timing-function | delay
+
+transition : font-size 2s ease-in-out 0.2s   // font size=all
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+     Transform 
+
+✅ Common Transform Properties
+🔄 Rotate
+
+
+.box {
+  transform: rotate(45deg);
+}
+
+--------------------------------------------------
+
+➡ Element 45 degree ghoom jaata hai
+
+↔️ Translate (Move)
+.box {
+  transform: translateX(50px);
+}
+--------------------------------------------------
+
+
+➡ Element right side move hota hai
+
+🔍 Scale (Zoom)
+.box {
+  transform: scale(1.2);
+}
+--------------------------------------------------
+
+
+➡ Element bada ho jaata hai
+
+🧊 3D Rotate
+.box {
+  transform: rotateX(45deg);
+}
+--------------------------------------------------
+
+.box {
+  transform: rotateY(45deg);
+}
+--------------------------------------------------
+
+.box {
+  transform: rotateZ(45deg);
+}
+--------------------------------------------------
+
+rotate: x 190deg;
+rotate: y 190deg;
+rotate: z 190deg;
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+CSS Transform
+scale 
+transform: scale(2);            // grow up 
+transform: scale(0.5);
+transform: scale(1, 2);    // x axis and y axis 
+
+transform: scaleX(0.5);
+transform: scaleY(0.5);
+
+
+---------------------------------------------------
+
+
+CSS Transform
+translate
+transform: translate(20px);
+transform: translate(20px, 50px);
+
+transform: translateX(20px);
+transform: translateY(20px);
+
+
+
+----------------------------------------------------
+
+skew
+
+transform : skew (30deg)
+
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+Animation
+
+
+To animate CSS elements
+
+@keyframes myName {
+  from {
+    font-size: 20px;
+  }
+  to {
+    font-size: 40px;
+  }
+}
+
+
+----------------------------------------
+
+Animation Properties
+
+animation-name
+
+animation-duration
+
+animation-timing-function
+
+animation-delay
+
+animation-iteration-count
+
+animation-direction  // normal{cycle}// reverse {to to from} //alternate {from to to}// alternate-reverse            //use mdn
+
+
+-------------------------------------------
+
+Use of these 
+
+
+Animation Properties – How to Use
+1. animation-name
+Specifies the name of the @keyframes animation.
+
+animation-name: myAnimation;
+
+2. animation-duration
+
+Sets how long the animation runs.
+
+animation-duration: 2s;
+
+3. animation-timing-function
+
+Controls the speed curve of the animation.
+
+animation-timing-function: ease-in;
+
+
+Common values: linear, ease, ease-in, ease-out
+
+4. animation-delay
+
+Adds a delay before animation starts.
+
+animation-delay: 1s;
+
+5. animation-iteration-count
+
+Defines how many times animation repeats.
+
+animation-iteration-count: infinite;
+
+
+(or 1, 2, 3…)
+
+6. animation-direction
+
+Sets direction of animation.
+
+animation-direction: alternate;
+
+
+Common values: normal, reverse, alternate
+
+
+
+-----------------------------------------
+Complete Example
+.box {
+  animation-name: move;
+  animation-duration: 2s;
+  animation-timing-function: linear;
+  animation-delay: 1s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+@keyframes move {
+  from { transform: translateX(0); }
+  to { transform: translateX(100px); }
+}
+
+
+--------------------------------------------
+
+Animation property shorthand 
+
+animation : myname 2s liner 3s liner 3s infinite normal 
+            
+           //name  //direction //timing function //delay //infineite //Direction
+
+---------------------------------------------
+
+@keyframes myName {
+  0% {
+    font-size: 20px;
+  }
+  50% {
+    font-size: 30px;
+  }
+  100% {
+    font-size: 40px;
+  }
+}
+
+
+//-------------------Finished ------------------------------------------------------------------
