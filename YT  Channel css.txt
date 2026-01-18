@@ -1,0 +1,140 @@
+Display Property
+
+display: inline / block / inline-block / none
+
+inline – Takes only the space required by the element (no margin/padding).
+
+block – Takes full space available in width.
+
+inline-block – Similar to inline but we can set margin and padding.
+
+none – Removes the element from the document flow.
+
+------------------------------------------------------------------------------------------------
+
+Visiblity
+
+Visiblity:hidden;
+
+---------------------------------------------------------------------------------------------------------
+
+For Opacity
+
+opacity value (0 to 1)
+
+RGBA(red,green,blue,alpha)  A decided opacity 
+
+
+----------------------------------------------------------------------------------------------------------
+
+Units in CSS
+
+Relative 
+
+%                   
+em   //box 1 =10px   if we set box 2 =1em then both are same   ex:like font-size properties
+rem    //Apply better way on font size     
+
+
+
+----------------------------
+
+Any Random text is in 16px
+
+----------------------------
+
+for %
+
+<div class="Parents">      // if parent width =100
+<div class="child">        // then child width 100-30 =  
+    set % =30
+</div>
+</div>
+
+
+
+
+-----------------------------------------------------------------------------------------------------------------------------
+
+vh:  relative to 1 % view port height    // is use to take a screen size height 
+
+vw: relative to 1 % view port width   // is use to take a screen size width
+
+
+
+------------------------------------------------------------------------------------------------------------------------------
+
+position property
+
+position propery : Static /relative /absolute /fixed /sticky
+
+--------------------------------------------------
+
+Position
+
+static – Default position; top, right, bottom, left, and z-index have no effect.
+​
+
+relative – Element is positioned relative to its normal position; top, right, bottom, left, and z-index work.
+​
+
+absolute – Positioned relative to the nearest positioned ancestor; removed from normal document flow.
+​
+
+fixed – Positioned relative to the browser window; stays in the same place when scrolling and is removed from flow.
+​
+
+sticky – Positioned based on the user’s scroll; behaves like relative until a threshold, then sticks like fixed.
+​
+-------------------------------------------------
+
+
+z index
+
+
+
+z-index
+
+It decides the stack level of elements.
+
+Overlapping elements with a larger z-index cover those with a smaller one.
+
+z-index: auto (0)
+
+z-index: 1 / 2 / …
+
+z-index: -1 / -2 / …
+
+
+
+z-index is not use for static 
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+background image 
+
+
+background-img: url("");
+
+
+
+--------------------------------
+
+Background size
+
+background Size : cover /contain/auto
+
+
+background-repeat:no-repeat;
+-------------------------------------------------------------------------------------------------------------------------
+
+
+
+Level - 4 
+
+
+Flex-box 
+Flexible Box Layout  
+
+IT is one dimensional layout  Mthod for arranging items in rows or Columns
+

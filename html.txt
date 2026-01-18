@@ -1,0 +1,95 @@
+<ul>
+    <li>Bread</li>
+    <li>Butter</li>
+    <li>Jam</li>
+</ul>
+-------------------------------------------------------------------
+<ol>
+    <li type="A">Bread</li>   // we change the type here type:attribute
+    <li>Butter</li>
+    <li>Jam</li>
+</ol>
+
+--------------------------------------------------------------------
+<a></a>  //anchor tag
+< a href=link >Google</a>
+---------------------------------------------------------------------
+Image Element 
+<Img src ="img.png" alt ="Random Image"
+
+------------------------------------------------------------------------------
+
+Inline elements (take up only necessary width)
+<a><abbr><acronym><b><bdo><big><br><button><cite><code><dfn><em><i><img><input><kbd><label><map><object><output><q><samp><script><select><small><span><strong><sub><sup><textarea><time><tt><var>
+
+
+Block elements  (take up with full width)
+  
+<address><article><aside><blockquote><canvas><dd><div><dl><dt><fieldset><figcaption><figure><footer><form><h1>-<h6><header><hr><li><main><nav><noscript><ol><p><pre><section><table><tfoot><ul><video>
+
+   
+---------------------------------------------------------------------------------------
+
+
+sementic and non symentic 
+
+sementic :that cant bee understand to how to apply these : Seo friendly :readable
+ 
+<article>
+<aside>  : related link ke sath link karwana 
+<details>
+<figcaption>
+<figure>
+<footer>
+<header>
+<main>
+<mark>
+<nav>
+<section> :group together related content 
+<summary>
+<time>
+
+
+
+non symentic  : 
+
+<span> 
+<dev>
+
+---------------------------------------------------------------------------
+
+    basic but imp 
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+   <header>
+    <nav>
+        
+    </nav>
+   </header>
+   <main>
+
+   </main>
+   <footer></footer>
+</body>
+</html>
+
+
+
+--------------------------------------------------------------------------------------------
+
+
+
+Emmet.io
+
+https://docs.emmet.io/cheat-sheet/   imp
+-----------------------------------------------------------------------------------------------------
+

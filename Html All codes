@@ -1,0 +1,94 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+   <header>
+    <nav>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi odit voluptate molestias quaerat, ipsa placeat repudiandae porro obcaecati, ratione corrupti minus vero facilis a sint tempora recusandae consequatur expedita beatae!</p>
+    </nav>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Cupiditate aliquam voluptate, doloribus in deserunt voluptatem consequuntur omnis vitae nostrum quo nobis ut quaerat provident dolorum consequatur accusamus minima debitis deleniti.</p>
+    <h3>Hey Faiz Where are you</h3>
+    <div><h4>Hey Faiz how are you</h4></div>
+   </header>
+   <main>
+
+   </main>
+   <footer></footer>
+</body>
+</html> -->
+
+
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------------->
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+   <div class="parent">
+   <div class="child">Div1</div>
+   <div class="child">Div2</div>
+   <div class="child">Div3</div>
+   </div>
+</body>
+</html> -->
+
+
+<!------------------------------------------------------------------------------------------------------------------------------------------------------------
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Creating Navbar</title>
+     <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+   <nav class="bap">
+      <div class="Parent">
+      <h3 id="logo">amazon.in</h3>
+      <a href="Amazon.in">Account</a>
+      <a href="Amazon.in">Home</a>
+      <a href="Amazon.in">Contact Us</a>
+      <a href="Amazon.in">Account</a>
+      <div class="search">
+       <input type="text" placeholder="Search Amazon.in">
+       <button>Search</button>
+       </div>
+</div>
+   </nav>
+</body>
+</html> -->
+
+
+<!-- -------------------------------------------------------------------------------------------------------------------------------------------------
+  -->
+
+<!-- 
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>%css</title>
+     <link rel="stylesheet" href="Style.css">
+  </head>
+  <body>
+   hello
+   <div id="div1">Div1
+      <div id="div2">Div2</div>
+   </div>
+  </body>
+  </html> -->
+
+<!-- -------------------------------------------------------------------------------------------------------------------------------------------------
+  -->

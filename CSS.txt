@@ -1,0 +1,654 @@
+-------------------------------------------------------------------------------------
+Color Property
+ color 
+ background color
+
+------------------------------------------------------------------------------------
+
+Text align 
+  text-align  (text align is here )
+  font-weight
+  text-decoretion
+  line-height
+  letter-spacing 
+  font-size
+
+
+--------------------------------------------------------------------------------
+text-align
+
+text-align: left / start
+
+text-align: right / end
+
+text-align: center
+
+text-align: justify
+
+-----------------------------------------------------------------------------------------
+
+Border
+
+
+ex:
+
+boder-solid:2px;
+border-dotted
+border-radius
+
+none: No border (default value).
+solid: A single, solid line.
+dotted: A series of dots.
+dashed: A series of long dashes.
+double: Two parallel lines.
+groove, ridge, inset, outset: 3D-effect borders.
+-------------------------------------------------------------------------
+
+height
+
+width : is in percentage 
+---------------------------------------------------------------------------------
+
+font-weight: normal // 400
+
+font-weight: bold // 700
+
+font-weight: 100
+
+font-weight: bolder
+
+font-weight: lighter
+
+
+----------------------------------------------------------------------------------------------
+
+font-family:                    //to change style 
+
+
+-----------------------------------------------------------------------------------------
+text-decoration:underline
+text-decoration:overline     
+text-decoration:line-through
+
+//for more see in text-decoration 
+
+
+----------------------------------------------------------------------------------------------------
+
+line-height:normal
+
+more on mdn
+
+----------------------------------------------------------------------------
+
+letter-spacing
+
+more on mdn
+ 
+---------------------------------------------------------------------------------------
+Font-size units in CSS
+
+Absolute      
+
+px                     //1 inch =96px    //px not sutable for responsive websites
+
+pt
+
+pc
+
+cm
+
+mm
+
+Relative                     // This unit is use for responsive websites
+
+%
+
+em
+
+rem
+
+ch
+
+vh
+
+
+
+---------------------------------------------------------------------------------------------------------
+
+            universal selector in css
+*{
+                select all 
+}
+
+
+--------------------------------------------------------------------------------------
+body{
+
+}  All
+----------------------------------------------------------------------------------------
+
+Id selector     denoted by #
+
+ID kis-kis elements ko de sakte hain?
+
+div
+
+section
+
+header
+
+footer
+
+nav
+
+main
+
+aside
+
+article
+
+🔹 Text / Content
+
+h1 – h6
+
+p
+
+span
+
+strong
+
+em
+
+label
+
+🔹 Forms
+
+form
+
+input
+
+textarea
+
+select
+
+option
+
+button
+
+🔹 Media
+
+img
+
+video
+
+audio
+
+🔹 Lists
+
+ul
+
+ol
+
+li
+
+🔹 Tables
+
+table
+
+thead
+
+tbody
+
+tr
+
+td
+
+th
+
+🔹 Links & Others
+
+a
+
+iframe
+
+canvas
+
+#myId{
+
+}
+
+
+
+-------------------------------------------------------------------------------------------------------
+🔁 id vs class (1 line)
+
+id (#) → unique element
+
+class (.) → multiple elements
+-------------------------------------------------------------------------------------------------------
+
+class selector |   .myclass{
+               | 
+               |    }
+
+✅ Common HTML Elements (jinhe class de sakte ho)
+🔹 Layout / Container
+
+div
+
+section
+
+header
+
+footer
+
+nav
+
+main
+
+article
+
+aside
+
+🔹 Text / Content
+
+h1 – h6
+
+p
+
+span
+
+label
+
+strong
+
+em
+
+🔹 Forms
+
+form
+
+input
+
+textarea
+
+select
+
+option
+
+button
+
+🔹 Media
+
+img
+
+video
+
+audio
+
+🔹 Lists
+
+ul
+
+ol
+
+li
+
+🔹 Tables
+
+table
+
+tr
+
+td
+
+th
+
+🔹 Links & Others
+
+a
+
+iframe
+
+canvas
+
+🧠 Important Rules (Short)
+
+class repeat ho sakti hai
+
+Ek element me multiple classes ho sakti hain
+
+Example
+<button class="btn primary large">Click</button>
+
+-----------------------------------------------------------------------------------------------------
+
+Desendant selector
+
+div p{      //we skip multiple level and write this 
+
+ property: value;
+}
+
+--------------------------- 
+
+p a{   a:anchor tag
+
+
+}
+-----------------------------
+
+// When div is there 
+
+.Post a{
+
+}
+---------------------------------
+
+nav ul li{
+
+
+}
+--------------------------------------------------------------------------------------------------------------
+
+Adjacent Sibling Combinator
+
+p+h3{
+
+}
+------------------------------
+
+//Child Combinator
+
+direct decendents
+-----------------------------------
+
+span->button  or div->p
+-----------------------------------
+
+span > button{
+
+}
+
+-----------------------------------
+
+div > p {
+
+}
+
+-----------------------------------
+
+div -> input
+
+div > input{     //only one level we go inside  so this is disadvantages
+
+
+}
+-----------------------------------------------------------------------------------------------------------------------
+
+
+
+Attribute Selector 
+
+select elenments based on the the presence or value of a given attribute
+
+input[attr="value"]{
+  property:value;
+}
+
+
+---------------------------------------------------------------------------------------------------------------------
+
+importance { id > class > element }  which is powefumm  
+
+
+
+importance { decendent selector > class selector > element se }  which is powefumm  
+
+
+--------------------------------------------------------------------------------------------------------------------------------
+
+pesudo Class 
+
+
+:hover
+
+:active   //when click then active 
+
+:checked   //radio buttuon or checkboxes
+
+:nth-of-type
+
+----------------------------------------------------------------
+element : pesudoclass
+{
+
+}
+--------------------------------------------------------------------------
+
+
+
+Pesudo Elements 
+
+A keywords added to a selector that lets you style a specific part of the seleted elements 
+
+# first-letter
+# first-line
+# selection    
+
+---------------------------------------------------------------------------------------------------------
+
+Padding-Property
+
+1) Padding-left
+2) Padding-right
+3) Padding-top
+4) Padding-bottom
+
+----------------
+div{
+  padding-left:50px;
+}
+----------------------------------------------------------------------------------------------------------------
+
+
+Border
+
+border-radius
+
+
+----------------------------------------------------------------------------------------------------------------
+CSS - Part 4
+
+Alpha & Opacity – video – 07:39     //opacity: 50%;
+
+Transitions in CSS – video – 10:05     // transition: width 2s ease-in 0.5s;
+
+Transform – Rotate – video – 05:02      //transform: translate(200px, 200px) rotate(90deg);
+
+Tranform – Scale – video – 03:12        //transform: skewX(20deg);
+
+Transform – Translate – video – 01:53
+
+Transform – Skew – video – 02:49
+
+Box Shadow – video – 03:21
+
+Background Image – video – 04:31
+
+Card Hover Effect – video – 08:22
+
+Position Property – video – 14:15
+
+Simple Smiley Face – video – 12:46
+
+Assignment Questions – pdf
+
+Assignment Solutions – pdf
+
+-------------------------------------------------------------------------------------------
+
+
+CSS – Part 5
+
+What is Flexbox? – video – 06:43
+
+Display Flex – video – 08:10    //display: flex;
+
+Flex Direction – video – 04:39    //flex-wrap: wrap;
+
+Justify Content – video – 08:04   //justify-content: space-evenly;
+
+Flex Wrap – video – 05:03
+
+Align Items – video – 05:23    //align-items: center;
+
+Align Content – video – 03:20
+
+Align Self – video – 02:26
+
+Flex Sizing – video – 11:09
+
+Flex Shorthand – video – 03:14
+
+Assignment Questions – pdf
+
+Assignment Solutions – pdf
+
+
+line-height: 50px;
+
+
+-----------------------
+
+
+flex properties
+
+flex-*
+flex
+flex-basis
+flex-direction
+flex-flow
+flex-grow
+flex-shrink
+flex-wrap
+
+--------------------------------------------------------------------------------------------------------
+
+What is Grid?
+A 2‑D layout system with rows and columns.
+
+css
+.container {
+  display: grid;
+}
+Grid Model
+Explains grid lines, tracks, cells, areas.
+
+css
+.container {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+}
+Grid Template
+Define rows and columns.
+
+css
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 100px 200px;
+}
+Grid Template (repeat)
+Use repeat() to avoid writing same size many times.
+
+css
+grid-template-columns: repeat(4, 1fr);
+Grid Gaps
+Space between rows and columns.
+
+css
+.container {
+  gap: 10px;          /* row + column */
+  /* or row-gap / column-gap */
+}
+Grid Columns
+Control column sizes.
+
+css
+.container {
+  grid-template-columns: 200px 1fr 2fr;
+}
+Grid Rows
+Control row sizes.
+
+css
+.container {
+  grid-template-rows: 100px auto 50px;
+}
+Grid Properties
+Shortcuts like grid, grid-column, grid-row.
+
+css
+.item {
+  grid-column: 1 / 3;   /* span from col 1 to 2 */
+  grid-row: 2 / 4;
+}
+Animation in CSS
+Animate properties over time.
+
+css
+.box {
+  animation: move 2s infinite;
+}
+@keyframes move {
+  from { transform: translateX(0); }
+  to   { transform: translateX(100px); }
+}
+Animation Shorthand
+Combine all animation values in one line.
+
+css
+.box {
+  animation: move 2s ease-in-out 1s infinite alternate;
+}
+% in Animation
+Use 0%, 50%, 100% inside @keyframes.
+
+css
+@keyframes fade {
+  0%   { opacity: 0; }
+  50%  { opacity: 1; }
+  100% { opacity: 0; }
+}
+Media Queries
+Change CSS based on screen size.
+
+css
+@media (max-width: 600px) {
+  .container { grid-template-columns: 1fr; }
+}
+Media Queries (Orientation)
+Target portrait or landscape.
+
+css
+@media (orientation: landscape) {
+  .banner { height: 200px; }
+}
+Pet Adoption Page
+Example project using grid, animation, media queries together.
+
+z-index
+Control which element appears on top in stacking.
+
+css
+.modal {
+  position: absolute;
+  z-index: 1000;
+}
+
+
+-----------------------------------------------------------------------------------------------------------------
+
+
