@@ -512,3 +512,6 @@ animation : myname 2s liner 3s liner 3s infinite normal
 
 
 //-------------------Finished ------------------------------------------------------------------
+
+
+cdn : content delivary network
